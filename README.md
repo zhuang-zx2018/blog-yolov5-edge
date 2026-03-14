@@ -5,10 +5,7 @@
 <img src="./文档图片/Matrix.png" alt="文档图片"  />
 
 ## 0. 集成工作包
-
-通过网盘分享的文件：YOLOv5WorkSpace.7z
-链接: https://pan.baidu.com/s/1CFDTMdE_wWmQmLIrcC7mpQ?pwd=ham7 提取码: ham7 
---来自百度网盘超级会员v8的分享
+暂不公开
 
 ## 1. 文档结构与阅读导航
 
